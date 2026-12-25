@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pankaj Bhardwaj - Official Telegram Channel</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans, Inter & Noto Sans Devanagari for crisp Hindi rendering -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', '"Inter"', '"Noto Sans Devanagari"', 'sans-serif'],
+                        hindi: ['"Noto Sans Devanagari"', '"Inter"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#060B14] text-white min-h-screen w-full flex flex-col items-center justify-center relative overflow-x-hidden px-4 py-12 selection:bg-cyan-500/30 selection:text-cyan-200">
+
+    <!-- Background Ambient Glow Effects -->
+    <div class="pointer-events-none fixed inset-0 overflow-hidden z-0">
+        <!-- Electric cyan/blue radial glow behind top/center avatar area -->
+        <div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[650px] h-[500px] bg-cyan-500/15 rounded-full blur-[130px]"></div>
+        <div class="absolute top-10 right-[10%] w-[350px] h-[350px] bg-blue-600/15 rounded-full blur-[120px]"></div>
+        <!-- Subtle emerald green tint on bottom left for depth -->
+        <div class="absolute bottom-0 left-0 w-[400px] h-[350px] bg-emerald-900/20 rounded-full blur-[120px]"></div>
+    </div>
+
+    <!-- Main Centered Content Container -->
+    <main class="relative z-10 w-full max-w-2xl mx-auto flex flex-col items-center text-center">
+
+        <!-- 1. Top Status Badge (Pill) -->
+        <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-[#071915]/80 border border-emerald-500/30 shadow-[0_0_20px_rgba(16,185,129,0.18)] backdrop-blur-sm mb-8 transition-all duration-300">
+            <!-- Glowing Green Dot -->
+            <span class="relative flex h-2.5 w-2.5 shrink-0">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400 shadow-[0_0_8px_#34d399]"></span>
+            </span>
+            <span class="text-xs sm:text-sm font-medium text-emerald-300 tracking-wide">
+                Official Telegram Channel
+            </span>
+            <span class="w-1 h-1 rounded-full bg-emerald-400/70"></span>
+            <span class="text-xs sm:text-sm font-medium text-emerald-300 tracking-wide">
+                <span id="online-count" class="font-bold text-white tabular-nums">1,249</span> Members Online
+            </span>
+        </div>
+
+        <!-- 2. Profile Avatar with Cyan-to-Blue Gradient Ring & Verified Badge -->
+        <div class="relative mb-7 group">
+            <!-- Outer soft cyan/blue glow -->
+            <div class="absolute -inset-1.5 rounded-full bg-gradient-to-br from-cyan-400 via-sky-500 to-blue-600 opacity-45 blur-md group-hover:opacity-70 transition duration-500"></div>
+            
+            <!-- Cyan-to-Blue Gradient Ring Border -->
+            <div class="relative w-[136px] h-[136px] sm:w-[144px] sm:h-[144px] rounded-full p-[3.5px] bg-gradient-to-b from-cyan-300 via-sky-500 to-blue-600 shadow-[0_0_32px_rgba(6,182,212,0.35)]">
+                <div class="w-full h-full rounded-full overflow-hidden bg-[#0c1424]">
+                    <!-- 
+                        NOTE: Replace the `src` URL below with Pankaj Bhardwaj's actual photo URL.
+                        For best results, use a square portrait image (e.g., 400x400px).
+                    -->
+                    <img 
+                        src="https://placehold.co/400x400/0f172a/22d3ee?text=PB" 
+                        alt="Pankaj Bhardwaj"
+                        onerror="this.onerror=null; this.src='https://placehold.co/400x400/0f172a/22d3ee?text=PB';"
+                        class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                    >
+                </div>
+            </div>
+
+            <!-- Verified Checkmark Badge (Bottom-Right) -->
+            <div class="absolute bottom-1 right-1 w-9 h-9 rounded-full bg-[#060B14] flex items-center justify-center p-[3px] shadow-lg" title="Verified Channel">
+                <div class="w-full h-full rounded-full bg-gradient-to-tr from-blue-500 to-cyan-300 flex items-center justify-center shadow-[0_0_12px_rgba(34,211,238,0.6)]">
+                    <!-- Checkmark SVG -->
+                    <svg class="w-4 h-4 text-[#060B14]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. Main Heading -->
+        <h1 class="text-4xl sm:text-5xl md:text-[54px] font-extrabold text-white tracking-tight leading-tight mb-3 drop-shadow-sm">
+            Pankaj Bhardwaj
+        </h1>
+
+        <!-- 4. Handle & Subscriber Count -->
+        <p class="text-[11px] sm:text-[13px] font-bold uppercase tracking-[0.18em] text-cyan-400 mb-6 flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
+            <span>@PANKAJBHARDWAJOFFICIAL</span>
+            <span class="text-cyan-400/60">•</span>
+            <span>25,000+ ACTIVE SUBSCRIBERS</span>
+        </p>
+
+        <!-- 5. Description Text (Hindi + English) -->
+        <p class="font-hindi text-[15px] sm:text-[17px] leading-relaxed text-slate-200 max-w-xl mx-auto mb-9 px-2">
+            रोज़ाना सबसे तेज़ अपडेट्स, Exclusive Insights, और Free Resources पाने के लिए आज ही हमारे Official Telegram Channel से जुड़ें। 
+            <span class="font-bold text-cyan-400">100% Free Joining!</span>
+        </p>
+
+        <!-- 6. Primary CTA Button -->
+        <a 
+            href="https://t.me/+aU93Xz1wVEsxZjI1" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="group relative inline-flex items-center justify-center gap-3 w-full max-w-[340px] sm:max-w-[380px] py-4 px-7 rounded-[16px] bg-gradient-to-r from-[#22d3ee] via-[#0ea5e9] to-[#2563eb] text-white font-extrabold text-[17px] sm:text-[18px] tracking-tight shadow-[0_0_35px_rgba(14,165,233,0.45)] hover:shadow-[0_0_48px_rgba(34,211,238,0.65)] hover:scale-[1.03] hover:brightness-110 active:scale-[0.98] transition-all duration-300 ease-out mb-6"
+        >
+            <!-- Solid Dark Navy Circular Telegram Icon -->
+            <span class="flex items-center justify-center w-8 h-8 rounded-full bg-[#060B14] text-cyan-300 shrink-0 transition-transform duration-300 group-hover:-rotate-6">
+                <svg class="w-4 h-4 -ml-0.5 mt-0.5" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M21.944 2.112a1.2 1.2 0 0 0-1.26-.166L2.454 9.756a1.15 1.15 0 0 0 .103 2.164l4.66 1.454 1.77 5.56a.85.85 0 0 0 1.38.352l2.58-2.345 4.862 3.58a1.15 1.15 0 0 0 1.8-.69l3.01-16.48a1.2 1.2 0 0 0-.675-1.239zm-4.12 4.303-7.91 7.152a.5.5 0 0 0-.15.274l-.35 2.155-.96-3.015 9.37-6.566z"/>
+                </svg>
+            </span>
+            <span>Join Telegram Channel Now</span>
+        </a>
+
+        <!-- 7. Ads Managed By Line -->
+        <p class="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.14em] text-slate-400 mb-7">
+            ADS MANAGED BY : <a href="tel:6399903136" class="text-cyan-400 hover:text-cyan-300 transition-colors ml-1">6399903136</a>
+        </p>
+
+        <!-- 8. Bottom Action Pills -->
+        <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4 w-full">
+            <!-- Left Pill: Live Countdown Timer (Emerald Green Accent) -->
+            <div class="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full bg-[#0b1322]/90 border border-emerald-500/25 text-xs sm:text-sm text-slate-300 shadow-lg backdrop-blur-sm">
+                <!-- Emerald Clock Icon -->
+                <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                <span>Free Invite Link Expires in:</span>
+                <span id="countdown-timer" class="font-bold text-emerald-400 tracking-wider tabular-nums min-w-[44px] text-left">14:24</span>
+            </div>
+
+            <!-- Right Pill: Copy Invite Link Button -->
+            <button 
+                id="copy-btn"
+                type="button"
+                onclick="copyInviteLink()"
+                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#0b1322]/90 border border-cyan-500/20 hover:border-cyan-400/50 hover:bg-[#101c31] active:scale-95 text-xs sm:text-sm font-medium text-slate-200 shadow-lg backdrop-blur-sm transition-all duration-200 cursor-pointer"
+            >
+                <!-- Copy Icon -->
+                <svg id="copy-icon" class="w-4 h-4 text-cyan-400 shrink-0 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <!-- Check Icon (Hidden by default) -->
+                <svg id="check-icon" class="w-4 h-4 text-emerald-400 shrink-0 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span id="copy-text">Copy Invite Link</span>
+            </button>
+        </div>
+
+    </main>
+
+    <!-- Hidden textarea fallback for reliable clipboard copying inside iframes -->
+    <textarea id="clipboard-fallback" class="sr-only" aria-hidden="true">https://t.me/+aU93Xz1wVEsxZjI1</textarea>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        (function () {
+            const TELEGRAM_LINK = "https://t.me/+aU93Xz1wVEsxZjI1";
+
+            /**
+             * 1. Live Online Member Count Fluctuation
+             * Smoothly updates the count between 1,240 and 1,265 every few seconds.
+             */
+            const onlineCountEl = document.getElementById("online-count");
+            let currentOnline = 1249;
+
+            function updateOnlineMembers() {
+                if (!onlineCountEl) return;
+                // Random delta between -3 and +3
+                const delta = Math.floor(Math.random() * 7) - 3;
+                currentOnline += delta;
+
+                // Keep strictly within realistic bounds [1240, 1265]
+                if (currentOnline < 1240) currentOnline = 1240 + Math.floor(Math.random() * 4);
+                if (currentOnline > 1265) currentOnline = 1265 - Math.floor(Math.random() * 4);
+
+                onlineCountEl.textContent = currentOnline.toLocaleString("en-US");
+            }
+
+            // Update every 3.5 seconds
+            setInterval(updateOnlineMembers, 3500);
+
+            /**
+             * 2. Live Countdown Timer
+             * Starts at 14:24 (864 seconds) and resets gracefully upon hitting 00:00.
+             */
+            const timerEl = document.getElementById("countdown-timer");
+            const INITIAL_SECONDS = (14 * 60) + 24; // 14:24
+            let remainingSeconds = INITIAL_SECONDS;
+
+            function formatTime(totalSeconds) {
+                const mins = Math.floor(totalSeconds / 60);
+                const secs = totalSeconds % 60;
+                return `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+            }
+
+            function tickTimer() {
+                if (!timerEl) return;
+                if (remainingSeconds <= 0) {
+                    remainingSeconds = INITIAL_SECONDS;
+                } else {
+                    remainingSeconds--;
+                }
+                timerEl.textContent = formatTime(remainingSeconds);
+            }
+
+            setInterval(tickTimer, 1000);
+
+            /**
+             * 3. Copy Invite Link Handler
+             * Uses document.execCommand('copy') for universal compatibility (including iframes).
+             */
+            let copyResetTimeout = null;
+
+            window.copyInviteLink = function () {
+                const copyBtn = document.getElementById("copy-btn");
+                const copyText = document.getElementById("copy-text");
+                const copyIcon = document.getElementById("copy-icon");
+                const checkIcon = document.getElementById("check-icon");
+                const fallbackEl = document.getElementById("clipboard-fallback");
+
+                let copied = false;
+
+                try {
+                    fallbackEl.value = TELEGRAM_LINK;
+                    fallbackEl.select();
+                    fallbackEl.setSelectionRange(0, 99999);
+                    copied = document.execCommand("copy");
+                    window.getSelection().removeAllRanges();
+                } catch (err) {
+                    console.error("Copy failed:", err);
+                }
+
+                // Update UI feedback
+                if (copyResetTimeout) clearTimeout(copyResetTimeout);
+
+                copyText.textContent = copied ? "Link Copied!" : "Link Ready!";
+                copyText.classList.add("text-emerald-400");
+                copyIcon.classList.add("hidden");
+                checkIcon.classList.remove("hidden");
+                copyBtn.classList.add("border-emerald-500/40", "bg-emerald-950/30");
+
+                // Revert back to default state after 2.5 seconds
+                copyResetTimeout = setTimeout(() => {
+                    copyText.textContent = "Copy Invite Link";
+                    copyText.classList.remove("text-emerald-400");
+                    copyIcon.classList.remove("hidden");
+                    checkIcon.classList.add("hidden");
+                    copyBtn.classList.remove("border-emerald-500/40", "bg-emerald-950/30");
+                }, 2500);
+            };
+        })();
+    </script>
+</body>
+</html>
